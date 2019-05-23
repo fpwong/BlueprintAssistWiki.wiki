@@ -1,5 +1,5 @@
 | Command | Hotkey | Example |
-| - | - | -- |
+| - | - | - | 
 | Open blueprint creation menu | Tab | ![](https://i.imgur.com/qRXXN1X.gif)
 | Format node | F | ![](https://i.imgur.com/RweXyxv.gif)
 | Format all events | Alt + F | *NOT IMPLEMENTED*
