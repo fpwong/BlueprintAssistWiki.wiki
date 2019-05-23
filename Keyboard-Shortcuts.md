@@ -5,11 +5,12 @@
 | Format all events | Alt + F
 | Smart wire node | SHIFT + F
 | Delete and link | SHIFT + Delete
+| Link Nodes Between Wires | Q
 | Link selected pin | Q
 | Link pin to nearest | SHIFT + Q
 | Link exec pin to nearest | CTRL + SHIFT + Q
-| Disconnect selected pin | D
-| Disconnect node execution | CTRL + SHIFT + D
+| Disconnect node execution | D
+| Disconnect selected pin | CTRL + D
 | Disconnect all node pins | CTRL + SHIFT + ALT + D
 | Toggle context sensitive | CTRL + T
 | Select pin | Arrow Keys
