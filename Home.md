@@ -28,8 +28,6 @@ Welcome to the BlueprintAssist wiki!
 
 ![](https://i.imgur.com/O201yCf.png)
 
-
-
 * Duplicate node for each link ( *CTRL + SHIFT + D* )
 
 ![](https://i.imgur.com/Ttm6kVR.gif)
