@@ -6,7 +6,7 @@
 | Smart wire node | SHIFT + F | ![](https://i.imgur.com/4I8rSp5.gif)
 | Delete and link | SHIFT + Delete | ![](https://i.imgur.com/Am3DkTn.gif)
 | Link Nodes Between Wires | Q | ![](https://i.imgur.com/wqGY1sS.gif)
-| Link selected pin | Q | 
+| Link selected pin | CTRL + Q | 
 | Link pin to nearest | SHIFT + Q
 | Link exec pin to nearest | CTRL + SHIFT + Q
 | Disconnect node execution | D | ![](https://i.imgur.com/nm2P8Q9.gif)
