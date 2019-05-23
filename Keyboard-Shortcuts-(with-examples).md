@@ -10,7 +10,7 @@
 | Link exec pin to nearest | CTRL + SHIFT + Q
 | Disconnect node execution | D | ![](https://i.imgur.com/nm2P8Q9.gif)
 | Disconnect selected pin | CTRL + D 
-| Disconnect all node pins | CTRL + SHIFT + ALT + D
+| Disconnect all node pins | CTRL + SHIFT + D
 | Toggle context sensitive | CTRL + T | ![](https://i.imgur.com/DvEXUfx.png)
 | Select pin | Arrow Keys
 | Select node | CTRL + Arrow Keys
