@@ -14,9 +14,9 @@
 | Toggle context sensitive | CTRL + T | ![](https://i.imgur.com/DvEXUfx.png)
 | Select pin | Arrow Keys
 | Select node | CTRL + Arrow Keys
-| Shift camera | CTRL + SHIFT + Arrow Keys
-| Swap node left | CTRL + , | ![](https://i.imgur.com/lh0MhUQ.gif)
-| Swap node right | CTRL + . | See Above
+| Shift camera | SHIFT + Arrow Keys
+| Swap node left | CTRL + SHIFT + Left | ![](https://i.imgur.com/lh0MhUQ.gif)
+| Swap node right | CTRL + SHIFT + Right | See Above
 | Edit selected pin value | CTRL + E | ![](https://i.imgur.com/o9nwFSc.gif)
 | Edit details menu | CTRL + SHIFT + E | ![](https://i.imgur.com/369upI5.gif)
 | Zoom to node tree | CTRL + =
