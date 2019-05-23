@@ -12,14 +12,14 @@
 | Disconnect node execution | D | ![](https://i.imgur.com/nm2P8Q9.gif)
 | Disconnect selected pin | CTRL + D 
 | Disconnect all node pins | CTRL + SHIFT + ALT + D
-| Toggle context sensitive | CTRL + T
+| Toggle context sensitive | CTRL + T | ![](https://i.imgur.com/DvEXUfx.png)
 | Select pin | Arrow Keys
 | Select node | CTRL + Arrow Keys
 | Shift camera | CTRL + SHIFT + Arrow Keys
 | Swap node left | CTRL + , | ![](https://i.imgur.com/lh0MhUQ.gif)
 | Swap node right | CTRL + . | See Above
-| Edit selected pin value | CTRL + E
-| Edit details menu | CTRL + SHIFT + E
+| Edit selected pin value | CTRL + E | ![](https://i.imgur.com/o9nwFSc.gif)
+| Edit details menu | CTRL + SHIFT + E | ![](https://i.imgur.com/369upI5.gif)
 | Zoom to node tree | CTRL + =
 | Go to previous selection history | CTRL + ALT + Left
 | Go to next selection history | CTRL + ALT + Right
