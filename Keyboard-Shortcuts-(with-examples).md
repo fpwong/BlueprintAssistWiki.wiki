@@ -3,11 +3,10 @@
 | Open blueprint creation menu | Tab | ![](https://i.imgur.com/qRXXN1X.gif)
 | Format node | F | ![](https://i.imgur.com/RweXyxv.gif)
 | Format all events | Alt + F | *NOT IMPLEMENTED*
-| Smart wire node | SHIFT + F | ![](https://i.imgur.com/4I8rSp5.gif)
 | Delete and link | SHIFT + Delete | ![](https://i.imgur.com/Am3DkTn.gif)
-| Link Nodes Between Wires | Q | ![](https://i.imgur.com/wqGY1sS.gif)
-| Link pin to nearest | CTRL + Q
-| Link exec pin to nearest | CTRL + SHIFT + Q
+| Link nodes between wires | Q | ![](https://i.imgur.com/wqGY1sS.gif)
+| Connect unlinked pins | CTRL + Q | ![](https://i.imgur.com/4I8rSp5.gif)
+| Link to hovered pin | CTRL + SHIFT + Q
 | Disconnect node execution | D | ![](https://i.imgur.com/nm2P8Q9.gif)
 | Disconnect selected pin | CTRL + D 
 | Disconnect all node pins | CTRL + SHIFT + D
@@ -15,13 +14,11 @@
 | Select pin | Arrow Keys
 | Select node | CTRL + Arrow Keys
 | Shift camera | SHIFT + Arrow Keys
-| Swap node left | CTRL + SHIFT + Left | ![](https://i.imgur.com/lh0MhUQ.gif)
-| Swap node right | CTRL + SHIFT + Right | See Above
+| Swap node left/right | CTRL + SHIFT + Left/Right | ![](https://i.imgur.com/lh0MhUQ.gif)
 | Edit selected pin value | CTRL + E | ![](https://i.imgur.com/o9nwFSc.gif)
 | Edit details menu | CTRL + SHIFT + E | ![](https://i.imgur.com/369upI5.gif)
-| Zoom to node tree | CTRL + =
-| Go to previous selection history | CTRL + ALT + Left
-| Go to next selection history | CTRL + ALT + Right
+| Zoom to node tree | CTRL + = | ![](https://i.imgur.com/VnpLdja.gif)
+| Go to previous/next selection history | CTRL + ALT + Left/RIGHT | *NOT IMPLEMENTED*
 | Add Symbol menu | CTRL + SHIFT + A
 | Focus search box menu | CTRL + SHIFT + G
 | Go to symbol menu | CTRL + G | ![](https://i.imgur.com/O201yCf.png)
