@@ -1,33 +1,33 @@
-# Features
-
-If you are interested have a look at the ![Keyboard Shortcuts Animated](https://github.com/fpwong/BlueprintAssistWiki/wiki/Keyboard-Shortcuts-Animated) for a full list of features.
-
-### Node creation
-
-* Node formatting
-   * Blueprints
+***
+> *The Blueprint Assist plugin allows you to **navigate** and **code** blueprints with your keyboard*
+***
+*This page is a quick overview: for a full list of features please look at the [Keyboard Shortcuts Animated](https://github.com/fpwong/BlueprintAssistWiki/wiki/Keyboard-Shortcuts-Animated) page*
+***
+### Formatting
+#### Blueprints
 ![](https://i.imgur.com/RweXyxv.gif)
-   * Behavior Tree
+#### Behavior Tree
 ![](https://i.imgur.com/KYE8Sl5.gif)
-   * ~~Material graph~~ (not supported yet)
-   * ~~Sound cue graph~~ (not supported yet)
-   * ~~Niagara~~ (not supported yet)
+
+Formatting for other graphs is not planned. I suggest using the free [GraphFormatter plugin](https://www.unrealengine.com/marketplace/en-US/slug/graph-formatter) (did not make that plugin)
 
 ***
 ### Navigating the graph
 
-* Pin selection ( *Arrow Keys* ) and editing ( *CTRL + E* )
-
+#### Pin selection and editing
 ![](https://i.imgur.com/nWEYjGq.gif)
 
-* Go-to-symbol menu ( *CTRL + G* )
-
+#### Go-to-symbol menu
 ![](https://i.imgur.com/O201yCf.png)
 
-* Duplicate node for each link ( *CTRL + SHIFT + D* )
+***
+### Miscellaneous helpful commands
 
+#### Link nodes between wires
+![](https://i.imgur.com/wqGY1sS.gif)
+
+#### Duplicate node for each link
 ![](https://i.imgur.com/Ttm6kVR.gif)
 
-* Smart delete ( *SHIFT + Delete* )
-
+#### Delete and keep links
 ![](https://i.imgur.com/Am3DkTn.gif)
