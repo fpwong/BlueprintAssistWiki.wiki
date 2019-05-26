@@ -20,7 +20,7 @@
 | Zoom to node tree | CTRL + = | ![](https://i.imgur.com/VnpLdja.gif)
 | Go to previous/next selection history | CTRL + ALT + Left/Right | *NOT IMPLEMENTED*
 | Add Symbol menu | CTRL + SHIFT + A | ![](https://i.imgur.com/FL6I9ry.png)
-| Focus search box menu | CTRL + SHIFT + G | ![https://i.imgur.com/zwHVLY4.png]
+| Focus search box menu | CTRL + SHIFT + G | ![](https://i.imgur.com/zwHVLY4.png)
 | Go to symbol menu | CTRL + G | ![](https://i.imgur.com/O201yCf.png)
 | Select variable menu | CTRL + SHIFT + V | ![](https://i.imgur.com/17WMoOU.png)
 | Open context menu for pin | CTRL + M | ![](https://i.imgur.com/WIenOKK.gif)
