@@ -23,7 +23,7 @@
 | Focus search box menu | CTRL + SHIFT + G | ![https://i.imgur.com/zwHVLY4.png]
 | Go to symbol menu | CTRL + G | ![](https://i.imgur.com/O201yCf.png)
 | Select variable menu | CTRL + SHIFT + V | ![](https://i.imgur.com/17WMoOU.png)
-| Open context menu for pin | CTRL + M
-| Open context menu for node | CTRL + SHIFT + M
+| Open context menu for pin | CTRL + M | ![](https://i.imgur.com/WIenOKK.gif)
+| Open context menu for node | CTRL + SHIFT + M | ![](https://i.imgur.com/UFeoR1M.gif)
 | Duplicate variable node | CTRL + SHIFT + W | ![](https://i.imgur.com/Ttm6kVR.gif)
 | Refresh node sizes | CTRL + SHIFT + R
