@@ -18,7 +18,6 @@
 | Edit selected pin value | CTRL + E | ![](https://i.imgur.com/o9nwFSc.gif)
 | Edit details menu | CTRL + SHIFT + E | ![](https://i.imgur.com/369upI5.gif)
 | Zoom to node tree | CTRL + = | ![](https://i.imgur.com/VnpLdja.gif)
-| Go to previous/next selection history | CTRL + ALT + Left/Right | *NOT IMPLEMENTED*
 | Add Symbol menu | CTRL + SHIFT + A | ![](https://i.imgur.com/FL6I9ry.png)
 | Focus search box menu | CTRL + SHIFT + G | ![](https://i.imgur.com/zwHVLY4.png)
 | Go to symbol menu | CTRL + G | ![](https://i.imgur.com/O201yCf.png)
@@ -27,3 +26,4 @@
 | Open context menu for node | CTRL + SHIFT + M | ![](https://i.imgur.com/UFeoR1M.gif)
 | Duplicate variable node | CTRL + SHIFT + W | ![](https://i.imgur.com/Ttm6kVR.gif)
 | Refresh node sizes | CTRL + SHIFT + R
+| Replace node | CTRL + H | TODO: add gif
