@@ -4,4 +4,4 @@ This is quite a common issue. The node size is calculated and saved when you ope
 ![](https://i.imgur.com/swDgaxQ.jpg)
 
 ## Undo is not working
-If undo stops working, go to the main UE4 tab (the one with your map) and click *Save Current*. This will clear the undo buffer
+If undo stops working, go to the main UE4 tab (the one with your map) and click *Save Current*. This will clear the undo history.
