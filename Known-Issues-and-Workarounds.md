@@ -3,7 +3,5 @@ This is quite a common issue. The node size is calculated and saved when you ope
 
 ![](https://i.imgur.com/swDgaxQ.jpg)
 
-## Hotkeys stop working
-(this should not happen anymore! - please tell me if this is happening to you) If the plugin hotkeys stop working you can try refreshing the graph (compile + save). If that doesn't fix it, reopening the blueprint should fix the issue.
-
-TODO
+## Undo is not working
+If undo stops working, go to the main UE4 tab (the one with your map) and click *Save Current*. This will clear the undo buffer
