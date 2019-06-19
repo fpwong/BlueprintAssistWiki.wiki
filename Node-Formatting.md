@@ -11,7 +11,3 @@ Not much information here, just gifs of the algorithm in action
 ![](https://i.imgur.com/w7yf7sR.gif)
 
 ***
-
-**Video highlight: formatting the grid-based game sample**
-
-*TODO*
