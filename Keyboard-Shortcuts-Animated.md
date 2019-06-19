@@ -25,5 +25,5 @@
 | Open context menu for pin | CTRL + M | ![](https://i.imgur.com/WIenOKK.gif)
 | Open context menu for node | CTRL + SHIFT + M | ![](https://i.imgur.com/UFeoR1M.gif)
 | Duplicate variable node | CTRL + SHIFT + V | ![](https://i.imgur.com/Ttm6kVR.gif)
-| Refresh node sizes | CTRL + SHIFT + R
+| Refresh node sizes | CTRL+SHIFT+R
 | Replace node | CTRL + H | TODO: add gif
