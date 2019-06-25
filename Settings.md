@@ -1,3 +1,9 @@
+## Settings
+
+Settings can be found under **Editor Preferences | Plugins | Blueprint Assist**
+
+***
+
 | General | Description |
 | - | - |
 | Pin Highlight Color | Changes the highlight color of the selected pin (best set to dark grey)
