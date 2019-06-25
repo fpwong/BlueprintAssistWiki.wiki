@@ -1,5 +1,3 @@
-## Settings
-
 Settings can be found under **Editor Preferences | Plugins | Blueprint Assist**
 
 ***
