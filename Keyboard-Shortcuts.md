@@ -1,3 +1,9 @@
+# Keyboard Shorcuts
+
+Keyboard shortcuts can be rebound under **Editor Preferences | General | Keyboard Shortcuts | Blueprint Assist Commands**
+
+***
+
 | Command | Hotkey |
 | - | - |
 | Select pin | ArrowKeys
@@ -5,6 +11,8 @@
 | Shift camera | SHIFT+Arrow Keys
 | Open blueprint creation menu | Tab
 | Format node | F
+| Format node with Helixing | None
+| Format node with LHS | None
 | Format all events | CTRL+R
 | Delete and link | SHIFT+Delete
 | Connect unlinked pins | Q
