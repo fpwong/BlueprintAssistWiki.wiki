@@ -1,5 +1,3 @@
-# Keyboard Shorcuts
-
 Keyboard shortcuts can be rebound under **Editor Preferences | General | Keyboard Shortcuts | Blueprint Assist Commands**
 
 ***
