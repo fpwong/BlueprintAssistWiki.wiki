@@ -1,38 +1,41 @@
-***
 ### Select pin
-> **Usage**: ArrowKeys
+> Selecting a node will select the top-right execution pin. Use the **ArrowKeys** to move the select pin
 
 ![](https://i.imgur.com/Grx5k6h.gif)
 ***
 ### Select node
-> **Usage**: CTRL + ArrowKeys
+> Select a node relative to the currently selected node using **CTRL + ArrowKeys**
 
 ![](https://i.imgur.com/a27GWt5.gif)
 ***
 ### Shift camera
-> **Usage**: SHIFT + Arrow Keys
+> Move the camera using **SHIFT + Arrow Keys**
 ***
 ### Open blueprint creation menu
-> **Usage**: Tab
+> Press **Tab** to open the blueprint creation menu. With a pin selected it will create the menu for the pin
 
 ![](https://i.imgur.com/qRXXN1X.gif)
 ***
 ### Format node
-> **Usage**: F
+> With a node selected press **F** to format the block of nodes. If the block of nodes has an event node, it will use it as the root node.
 
 ![](https://i.imgur.com/RweXyxv.gif)
 ***
 ### Format all events
-> **Usage**: CTRL + R
+> Press **CTRL + R** to format all event nodes on the graph. Using the option: *Use columns for format all*, blocks are grouped together based on the type of event node. In this order: "TODO" With the option off, each block of nodes is simply placed below each other.
+
+> Blocks can be reordered by moving the height of the event node above the other block.
+
 > **Usage**: TODO: Add gif
+
 ***
 ### Delete and link
-> **Usage**: SHIFT + Delete
+> With a node selected press **SHIFT + Delete** to delete the node while preserving the links
 
 ![](https://i.imgur.com/Am3DkTn.gif)
 ***
 ### Connect unlinked pins
-> **Usage**: Q
+> With a node selected press **Q** to link to nearby nodes
 
 ![](https://i.imgur.com/4I8rSp5.gif)
 ***
