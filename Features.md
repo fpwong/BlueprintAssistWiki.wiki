@@ -40,32 +40,32 @@
 ![](https://i.imgur.com/4I8rSp5.gif)
 ***
 ### Link nodes between wires
-> **Usage**: CTRL + Q
+> Select a node, hover a wire or pin and press **CTRL + Q** to link the node
 
 ![](https://i.imgur.com/wqGY1sS.gif)
 ***
 ### Link to hovered pin
-> **Usage**: CTRL + SHIFT + Q
+> Select a pin, hover a pin and press **CTRL + SHIFT + Q** to link the two pins
 
 ![](https://i.imgur.com/fvDGTUQ.gif)
 ***
-### Disconnect selected pin
-> **Usage**: D
+### Disconnect selected wire or pin
+> Hover a wire or pin and press **D** to disconnect
 
 ![](https://i.imgur.com/fYB6eeX.gif)
 ***
 ### Disconnect node execution
-> **Usage**: CTRL + D
+> Select a node and press **CTRL + D** to disconnect all execution
 
 ![](https://i.imgur.com/nm2P8Q9.gif)
 ***
 ### Disconnect all pins
-> **Usage**: CTRL + SHIFT + D
+> Select a node and press **CTRL + SHIFT + D** to disconnect all pins
 
 ![](https://i.imgur.com/7RZ7Pj4.gif)
 ***
 ### Toggle context sensitive
-> **Usage**: CTRL + T
+> With the blueprint creation menu open, press **CTRL + T** to toggle context sensitive
 
 ![](https://i.imgur.com/DvEXUfx.png)
 ***
