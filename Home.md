@@ -1,7 +1,7 @@
 ***
 > *The Blueprint Assist plugin allows you to **navigate** and **code** blueprints with your keyboard*
 ***
-*This page is a quick overview: for a full list of features please look at the [Keyboard Shortcuts Animated](https://github.com/fpwong/BlueprintAssistWiki/wiki/Keyboard-Shortcuts-Animated) page*
+*This page is a quick overview: for a full list of features please look at the [Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page*
 ***
 ### Formatting
 #### Blueprints
