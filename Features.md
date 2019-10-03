@@ -1,3 +1,40 @@
+## Table of Contents
+
+| Feature | Hotkey |
+| - | - |
+| [Select pin](#select-pin) | ArrowKeys
+| [Select node](#select-node) | CTRL + ArrowKeys
+| [Shift camera](#shift-camera) | SHIFT + ArrowKeys
+| [Open blueprint creation menu](#open-blueprint-creation-menu) | Tab
+| [Format node](#format-node) | F
+| [Format node selectively](#format-node-selectively) | Shift + F
+| [Format node with Helixing](#format-node-with-helixing) | Unbound
+| [Format node with LHS](#format-node-with-LHS) | Unbound
+| [Format all events](#format-all-events) | CTRL + R
+| [Delete and link](#delete-and-link) | SHIFT + Delete
+| [Connect unlinked pins](#connect-unlinked-pins) | Q
+| [Link nodes between wires](#link-nodes-between-wires) | CTRL + Q
+| [Link to hovered pin](#link-to-hovered-pin) | CTRL + SHIFT + Q
+| [Disconnect selected pin](#disconnect-selected-pin) | D
+| [Disconnect node execution](#disconnect-node-execution) | CTRL + D
+| [Disconnect all pins](#disconnect-all-pins) | CTRL + SHIFT + D
+| [Toggle context sensitive](#toggle-context-sensitive) | CTRL + T
+| [Swap node left/right](#swap-node-left/right) | CTRL + SHIFT + Left/Right
+| [Edit selected pin value](#edit-selected-pin-value) | CTRL + E
+| [Edit details menu](#edit-details-menu) | CTRL + SHIFT + E
+| [Zoom to node tree](#zoom-to-node-tree) | CTRL + =
+| [Add Symbol menu](#add-symbol-menu) | CTRL + SHIFT + A
+| [Focus search box menu](#focus-search-box-menu) | CTRL + ALT + F
+| [Go to symbol menu](#go-to-symbol-menu) | CTRL + G
+| [Select variable menu](#select-variable-menu) | CTRL + SHIFT + G
+| [Open context menu for pin](#open-context-menu-for-pin) | CTRL+  M
+| [Open context menu for node](#open-context-menu-for-node) | CTRL + SHIFT + M
+| [Duplicate variable node](#duplicate-variable-node) | CTRL + SHIFT + V
+| [Refresh node sizes](#refresh-node-sizes) | CTRL + SHIFT + R
+| [Replace node](#replace-node) | CTRL + H
+
+---
+
 ### Select pin
 * Use the `ArrowKeys` to move the selected pin
 
