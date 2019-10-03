@@ -1,133 +1,164 @@
 ### Select pin
-> Selecting a node will select the top-right execution pin. Use the **ArrowKeys** to move the select pin
+* Use the `ArrowKeys` to move the selected pin
+
+* Selecting a node will select the top-right execution pin
+
+* You can also select a pin by left-clicking on it
 
 ![](https://i.imgur.com/Grx5k6h.gif)
 ***
 ### Select node
-> Select a node relative to the currently selected node using **CTRL + ArrowKeys**
+* Select a node using `CTRL + ArrowKeys`
 
 ![](https://i.imgur.com/a27GWt5.gif)
 ***
-### Shift camera
-> Move the camera using **SHIFT + Arrow Keys**
-***
 ### Open blueprint creation menu
-> Press **Tab** to open the blueprint creation menu. With a pin selected it will create the menu for the pin
+* Press `Tab` to open the blueprint creation menu. With a pin selected it will create the menu for the pin
 
 ![](https://i.imgur.com/qRXXN1X.gif)
 ***
 ### Format node
-> With a node selected press **F** to format the block of nodes. If the block of nodes has an event node, it will use it as the root node.
+* With a node selected press `F` to format the block of nodes
+* If the block of nodes has an event node, it will use it as the root node
+* Two styles for parameters `Helixing` and `LHS (Left-hand side)`
+* There are commands to forcing a formatting style (hotkeys are unbound by default)
+    * Format with Helixing
+    * Format with LHS (left-hand side)
 
 ![](https://i.imgur.com/RweXyxv.gif)
 ***
+### Format node selectively
+* With multiple nodes selected press `Shift + F` to format *only* the selected nodes
+* If you have a single node selected, this command will selectively format the node tree to the right
+
+![](https://i.imgur.com/xnyZeLo.gif)
+
+***
 ### Format all events
-> Press **CTRL + R** to format all event nodes on the graph. Using the option: *Use columns for format all*, blocks are grouped together based on the type of event node. In this order: "TODO" With the option off, each block of nodes is simply placed below each other.
+* Press `CTRL + R` to format all event nodes on the graph. 
 
-> Blocks can be reordered by moving the height of the event node above the other block.
+* Using the option: `Use columns for format all`, events are laid out in columns based on the type of event node
 
-> **Usage**: TODO: Add gif
+* Blocks can be reordered by moving the height of the event node above the other block.
+
+![](https://i.imgur.com/BExmivg.gif)
 
 ***
 ### Delete and link
-> With a node selected press **SHIFT + Delete** to delete the node while preserving the links
+* With a node selected press `SHIFT + DEL` to delete the node while preserving the links
 
 ![](https://i.imgur.com/Am3DkTn.gif)
 ***
 ### Connect unlinked pins
-> With a node selected press **Q** to link to nearby nodes
+* With a node selected, press `Q` to connect unlinked pins to nearby nodes
 
 ![](https://i.imgur.com/4I8rSp5.gif)
 ***
 ### Link nodes between wires
-> Select a node, hover a wire or pin and press **CTRL + Q** to link the node
+* With a node selected, hover a wire or pin and press `CTRL + Q` to link the node
 
 ![](https://i.imgur.com/wqGY1sS.gif)
 ***
 ### Link to hovered pin
-> Select a pin, hover a pin and press **CTRL + SHIFT + Q** to link the two pins
+* Select a pin, then hover another pin and press `CTRL + SHIFT + Q` to link the two pins
 
 ![](https://i.imgur.com/fvDGTUQ.gif)
 ***
 ### Disconnect selected wire or pin
-> Hover a wire or pin and press **D** to disconnect
+* Hover a wire or pin and press `D` to disconnect
 
 ![](https://i.imgur.com/fYB6eeX.gif)
 ***
 ### Disconnect node execution
-> Select a node and press **CTRL + D** to disconnect all execution
+* Select a node and press `CTRL + D` to disconnect node execution
 
 ![](https://i.imgur.com/nm2P8Q9.gif)
 ***
 ### Disconnect all pins
-> Select a node and press **CTRL + SHIFT + D** to disconnect all pins
+* Select a node and press `CTRL + SHIFT + D` to disconnect all pins
 
 ![](https://i.imgur.com/7RZ7Pj4.gif)
 ***
 ### Toggle context sensitive
-> With the blueprint creation menu open, press **CTRL + T** to toggle context sensitive
+* With the blueprint creation menu open, press `CTRL + T` to toggle context sensitive
 
 ![](https://i.imgur.com/DvEXUfx.png)
 ***
 ### Swap node left/right
-> **Usage**: CTRL + SHIFT + Left/Right
+* With a node selected, press `CTRL + SHIFT + (Left / Right)` to swap the node execution left or right
 
 ![](https://i.imgur.com/lh0MhUQ.gif)
 ***
 ### Edit selected pin value
-> **Usage**: CTRL + E
+* Press `CTRL + E` to start editing the value of the selected pin
+* Pressing the hotkey again will move to the next editable value on the pin (for example when editing the Delta Location Vector)
 
 ![](https://i.imgur.com/o9nwFSc.gif)
 ***
 ### Edit details menu
-> **Usage**: CTRL + SHIFT + E
+* Pressing `CTRL + SHIFT + E` will bring up a menu with a list of variables in the Details panel
+* Selecting an item in the menu will bring keyboard focus to that variable (boolean variables will be toggled)
 
 ![](https://i.imgur.com/369upI5.gif)
 ***
 ### Zoom to node tree
-> **Usage**: CTRL + =
+* Pressing `CTRL + Equals` will zoom to fit the node tree (all nodes connected to the current node)
 
 ![](https://i.imgur.com/VnpLdja.gif)
 ***
 ### Add Symbol menu
-> **Usage**: CTRL + SHIFT + A
+* Pressing `CTRL + SHIFT + A` will open a menu allowing you to add a new *graph*, *function* *macro*, *variable* or *event dispatcher*
 
 ![](https://i.imgur.com/FL6I9ry.png)
+
+***
+### Go to symbol menu
+* Pressing `CTRL + G` will open a menu allowing you to bring viewport focus to any *function* / *macro* / *graph* / *event*
+
+![](https://i.imgur.com/O201yCf.png)
+
 ***
 ### Focus search box menu
-> **Usage**: CTRL + ALT + F
+* Pressing `CTRL + ALT + F` will open a menu allowing you to bring keyboard focus to a search box in the current window
 
 ![](https://i.imgur.com/zwHVLY4.png)
 ***
-### Go to symbol menu
-> **Usage**: CTRL + G
-
-![](https://i.imgur.com/O201yCf.png)
-***
 ### Select variable menu
-> **Usage**: CTRL + SHIFT + G
+* Pressing `CTRL + SHIFT + G` will open a menu allowing you to focus a variable in the blueprint
 
 ![](https://i.imgur.com/17WMoOU.png)
 ***
 ### Open context menu for pin
-> **Usage**: CTRL + M
+* Pressing `CTRL + M` will bring up the pin actions for the selected pin
 
 ![](https://i.imgur.com/WIenOKK.gif)
 ***
 ### Open context menu for node
-> **Usage**: CTRL + SHIFT + M
+* Pressing `CTRL + SHIFT + M` will bring up the node actions for the selected node
 
 ![](https://i.imgur.com/UFeoR1M.gif)
 ***
 ### Duplicate variable node
-> **Usage**: CTRL + SHIFT + V
+* Pressing `CTRL + SHIFT + V` will duplicate a variable node for each of it's links
 
 ![](https://i.imgur.com/Ttm6kVR.gif)
 ***
 ### Refresh node sizes
-> **Usage**: CTRL + SHIFT + R
-> **Usage**: TODO: add gif
+* Pressing `CTRL + SHIFT + R` will refresh the node sizes used internally by the plugin
+* This is required as nodes will often change their size when renaming, adding / removing pins or when expanded
+
+![](https://i.imgur.com/O5mKFXU.gif)
+
+>  Here, the `Print String` node has been expanded and its height changes. We need to refresh the node size to get the formatting correct.
+
 ***
+
 ### Replace node
-> **Usage**: CTRL + H
-> **Usage**: TODO: add gif
+* Replace the selected node with a new node by pressing `CTRL + H`
+
+![](https://i.imgur.com/i14zp6I.gif)
+
+### Shift camera
+* Move the camera using `SHIFT + Arrow Keys`
+
+***
