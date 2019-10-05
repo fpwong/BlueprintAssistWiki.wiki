@@ -1,4 +1,4 @@
-# This page is not being updated please check out the ![Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page
+# This page is not being updated please check out the [Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page
 
 | Command | Hotkey | Example |
 | - | - | - |
