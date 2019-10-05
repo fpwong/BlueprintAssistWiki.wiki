@@ -1,3 +1,5 @@
+# This page is not being updated please check out the ![Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page
+
 | Command | Hotkey | Example |
 | - | - | - |
 | Select pin | ArrowKeys | ![](https://i.imgur.com/Grx5k6h.gif)
