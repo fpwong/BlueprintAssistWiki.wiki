@@ -9,6 +9,12 @@
 
 ---
 
+### Example of reroute node tracks
+
+![](https://i.imgur.com/TQjzTiZ.png)
+
+---
+
 ### Event with multiple branches
 
 ![](https://i.imgur.com/FKVJARX.png)
