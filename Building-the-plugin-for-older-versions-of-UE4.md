@@ -1,4 +1,4 @@
-1. Download the plugin through the marketplace
+1. Download the plugin through the marketplace for a newer version of the engine
 2. Open the command prompt
 3. Build the plugin for your version of unreal using the command below
 
