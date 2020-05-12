@@ -32,6 +32,11 @@
 | [Duplicate variable node](#duplicate-variable-node) | CTRL + SHIFT + V
 | [Refresh node sizes](#refresh-node-sizes) | CTRL + SHIFT + R
 | [Replace node](#replace-node) | CTRL + H
+| [Go to settings](#go-to-settings) | CTRL + K
+| [Toggle nodes](#toggle-nodes) | CTRL + /
+| [Split pin](#split--recombine-pin) | ALT + Q
+| [Recombine pin](#split--recombine-pin) | ALT + CTRL + Q
+| [Create variable menu](#create-variable-menu) | CTRL + I
 
 ---
 
