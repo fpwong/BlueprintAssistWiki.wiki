@@ -8,14 +8,12 @@
 | [Open blueprint creation menu](#open-blueprint-creation-menu) | Tab
 | [Format node](#format-node) | F
 | [Format node selectively](#format-node-selectively) | Shift + F
-| [Format node with Helixing](#format-node-with-helixing) | Unbound
-| [Format node with LHS](#format-node-with-LHS) | Unbound
 | [Format all events](#format-all-events) | CTRL + R
 | [Delete and link](#delete-and-link) | SHIFT + Delete
 | [Connect unlinked pins](#connect-unlinked-pins) | Q
 | [Link nodes between wires](#link-nodes-between-wires) | CTRL + Q
 | [Link to hovered pin](#link-to-hovered-pin) | CTRL + SHIFT + Q
-| [Disconnect selected pin](#disconnect-selected-pin) | D
+| [Disconnect selected pin](#disconnect-selected-wire-or-pin) | D
 | [Disconnect node execution](#disconnect-node-execution) | CTRL + D
 | [Disconnect all pins](#disconnect-all-pins) | CTRL + SHIFT + D
 | [Toggle context sensitive](#toggle-context-sensitive) | CTRL + T
@@ -62,10 +60,15 @@
 ### Format node
 * With a node selected press `F` to format the block of nodes
 * If the block of nodes has an event node, it will use it as the root node
-* Two styles for parameters `Helixing` and `LHS (Left-hand side)`
-* There are commands to forcing a formatting style (hotkeys are unbound by default)
+* Two styles for parameters: 
+    * `Helixing`: Parameter nodes are placed below 
+    * `LHS (Left-hand side)`: Parameter nodes are placed on the LHS of the node
+* There are commands to forcing a formatting style (unbound by default)
     * Format with Helixing
     * Format with LHS (left-hand side)
+* Important settings:
+    * Account for comment boxes (Experimental): Uses comment box bounds when formatting
+    * Center branches: centers nodes instead of positioning them top-to-bottom
 
 ![](https://i.imgur.com/RweXyxv.gif)
 ***
@@ -180,6 +183,7 @@
 
 ![](https://i.imgur.com/UFeoR1M.gif)
 ***
+
 ### Duplicate variable node
 * Pressing `CTRL + SHIFT + V` will duplicate a variable node for each of it's links
 
@@ -192,15 +196,40 @@
 ![](https://i.imgur.com/O5mKFXU.gif)
 
 >  Here, the `Print String` node has been expanded and its height changes. We need to refresh the node size to get the formatting correct.
-
 ***
 
 ### Replace node
 * Replace the selected node with a new node by pressing `CTRL + H`
 
 ![](https://i.imgur.com/i14zp6I.gif)
+***
 
 ### Shift camera
 * Move the camera using `SHIFT + Arrow Keys`
+***
 
+### Go To Settings
+* Opens a menu using `CTRL + K` which lets you open a category in the settings
+
+![](https://i.imgur.com/h9LwuTF.png)
+***
+
+### Toggle nodes
+* Toggle the current node(s) between disabled or enabled using `CTRL + /`
+
+![](https://i.imgur.com/UrlZ4pU.gif)
+***
+
+### Create variable menu
+* Open a menu which allows you to create a menu using `CTRL + I`
+* Set defaults for all properties in the menu (e.g. default Category / Public / Private)
+
+![](https://i.imgur.com/ID3Z9yC.png)
+***
+
+### Split / Recombine pin
+* Split hovered or selected pin using `ALT + Q`
+* Recombine using `ALT + CTRL + Q`  
+
+![](https://i.imgur.com/r0W5Hqb.gif)
 ***
