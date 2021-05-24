@@ -2,11 +2,12 @@
 
 ![](https://i.imgur.com/6U94F31.jpg)
 
-### The plugin settings will be saved to the file: `{Project Folder}/Config/DefaultEditorPerProjectUserSettings.ini`
+### The plugin settings will be saved to the file
+* `{Project Folder}/Config/DefaultEditorPerProjectUserSettings.ini`
 
 ![](https://i.imgur.com/IPXN7EC.jpg)
 
-You can edit the settings as plain text under the Blueprint Assist section. It will look similar to this:
+You can check in the file to source control. If you wish to edit the settings as plain text, see the Blueprint Assist section. It will look similar to this:
 
 ```
 [/Script/BlueprintAssist.BASettings]
