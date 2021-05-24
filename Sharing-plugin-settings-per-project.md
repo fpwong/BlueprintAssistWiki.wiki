@@ -7,7 +7,8 @@
 
 ![](https://i.imgur.com/IPXN7EC.jpg)
 
-You can check in the file to source control. If you wish to edit the settings as plain text, see the Blueprint Assist section. It will look similar to this:
+* Add the file to source control (it may already have been added if you have source control enabled in UE4)
+* If you wish to edit the settings as plain text, see the Blueprint Assist section. It will look like this:
 
 ```
 [/Script/BlueprintAssist.BASettings]
