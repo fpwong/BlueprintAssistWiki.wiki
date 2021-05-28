@@ -1,5 +1,7 @@
-***
-> *The Blueprint Assist plugin allows you to **navigate** and **code** blueprints with your keyboard*
+# [Marketplace](https://www.unrealengine.com/marketplace/en-US/product/blueprint-assist) | [Forum Post](https://forums.unrealengine.com/t/blueprint-assist-plugin/214123)
+
+The Blueprint Assist plugin allows you to navigate and code blueprints with your keyboard.
+
 ***
 *This page is a quick overview: for a full list of features please look at the [Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page*
 ***
