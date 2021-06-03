@@ -1,4 +1,4 @@
-### 3.0.0 (WIP)
+### 3.0.0
 
 * Added open window menu, easy method to open *most* editor windows: `Ctrl+Shift+K` (this replaces the open setting menu)
 * Added tab switcher menu: `Shift+Tab`
