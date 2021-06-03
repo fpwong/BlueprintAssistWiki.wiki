@@ -11,7 +11,7 @@
 #### Behavior Tree
 ![](https://i.imgur.com/KYE8Sl5.gif)
 
-Formatting for other graphs is not planned. I suggest using the free [GraphFormatter plugin](https://www.unrealengine.com/marketplace/en-US/slug/graph-formatter) (did not make that plugin)
+Formatting for other graphs is supported, but is very simple compared to the blueprint editor.
 
 ***
 ### Navigating the graph
