@@ -14,8 +14,8 @@
 * Numerous improvements to formatting
 * Fix issue with sharing settings through source control: https://github.com/fpwong/BlueprintAssistWiki/wiki/Sharing-plugin-settings-per-project
 * Fix compile issues with UE5
-* Fixed issue with creating knot nodes: [#32](https://github.com/fpwong/BlueprintAssistWiki/issues/32)
-* Fixed issue with select variable menu: [#28](https://github.com/fpwong/BlueprintAssistWiki/issues/28)
-* Fixed issue with create symbol menu: [#27](https://github.com/fpwong/BlueprintAssistWiki/issues/27)
-* Fixed issue with undo not working correctly on comments: [#23](https://github.com/fpwong/BlueprintAssistWiki/issues/23)
+* Fixed issue with creating knot nodes [#32](https://github.com/fpwong/BlueprintAssistWiki/issues/32)
+* Fixed issue with select variable menu [#28](https://github.com/fpwong/BlueprintAssistWiki/issues/28)
+* Fixed issue with create symbol menu [#27](https://github.com/fpwong/BlueprintAssistWiki/issues/27)
+* Fixed issue with undo not working correctly on comments [#23](https://github.com/fpwong/BlueprintAssistWiki/issues/23)
 * Fixed issue with undo not working correctly when running format all on unlinked event nodes
