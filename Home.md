@@ -11,7 +11,7 @@
 #### Behavior Tree
 ![](https://i.imgur.com/KYE8Sl5.gif)
 
-Formatting for other graphs is supported, but is very simple compared to the blueprint editor. Works well for simple graphs such as Sound Cues but not well for complex graphs such as the Material Editor.
+> Formatting for other graphs is supported, but is very simple compared to the blueprint editor. Works well for simple graphs such as Sound Cues but not well for complex graphs such as the Material Editor.
 
 ***
 ### Navigating the graph
