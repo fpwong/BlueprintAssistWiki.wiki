@@ -1,7 +1,14 @@
-### Example graph
+**Auto position nodes as you create them**
 
-![](https://forums.unrealengine.com/filedata/fetch?id=1613771&d=1556616005)
---- 
+![](https://i.imgur.com/Lbte1lF.gif)
+
+***
+
+**Produces readable results on complex blueprints**
+
+![](https://i.imgur.com/w7yf7sR.gif)
+
+***
 
 ### Simple event
 
