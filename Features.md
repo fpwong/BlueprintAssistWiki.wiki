@@ -30,11 +30,22 @@
 | [Duplicate variable node](#duplicate-variable-node) | CTRL + SHIFT + V
 | [Refresh node sizes](#refresh-node-sizes) | CTRL + SHIFT + R
 | [Replace node](#replace-node) | CTRL + H
-| [Go to settings](#go-to-settings) | CTRL + K
+| [Open window menu](#open-window-menu) | CTRL + K
 | [Toggle nodes](#toggle-nodes) | CTRL + /
 | [Split pin](#split--recombine-pin) | ALT + Q
 | [Recombine pin](#split--recombine-pin) | ALT + CTRL + Q
-| [Create variable menu](#create-variable-menu) | CTRL + I
+| [Rename selected node](#rename-selected-node) | F2
+| Toggle fullscreen | ALT + Enter
+
+## Miscellaneous
+
+| Feature |
+| - |
+| [Generate getter and setter](#generate-getter-and-setter)
+| [Set variable defaults](#set-variable-defaults)
+| [Auto add parent node](#auto-add-parent-node)
+| [Auto enable Instance Editable](#auto-enable-instance-editable)
+| [Invisible knot nodes](#invisible-knot-nodes)
 
 ---
 
@@ -197,7 +208,7 @@
 
 >  Here, the `Print String` node has been expanded and its height changes. We need to refresh the node size to get the formatting correct.
 ***
-
+x
 ### Replace node
 * Replace the selected node with a new node by pressing `CTRL + H`
 
@@ -208,28 +219,57 @@
 * Move the camera using `SHIFT + Arrow Keys`
 ***
 
-### Go To Settings
-* Opens a menu using `CTRL + K` which lets you open a category in the settings
+### Open window menu
+* Search and open a menu or setting with `CTRL + SHIFT + K`
 
-![](https://i.imgur.com/h9LwuTF.png)
+![](https://i.imgur.com/WJld0RN.gif)
 ***
 
 ### Toggle nodes
-* Toggle the current node(s) between disabled or enabled using `CTRL + /`
+* Disabled or enable selected nodes using `CTRL + \`
 
-![](https://i.imgur.com/UrlZ4pU.gif)
+![](https://i.imgur.com/dBgFyyJ.gif)
 ***
 
-### Create variable menu
-* Open a menu which allows you to create a menu using `CTRL + I`
-* Set defaults for all properties in the menu (e.g. default Category / Public / Private)
-
-![](https://i.imgur.com/ID3Z9yC.png)
-***
-
-### Split / Recombine pin
+### Split / recombine pin
 * Split hovered or selected pin using `ALT + Q`
 * Recombine using `ALT + CTRL + Q`  
 
 ![](https://i.imgur.com/r0W5Hqb.gif)
 ***
+
+### Rename selected node
+* Rename selected *variable* or *macro* by pressing `F2`
+
+![](https://i.imgur.com/x5vIOBz.gif)
+
+## Miscellaneous features
+
+### Generate getter and setter
+* New context menu actions for variables to generate getter and setter
+* Setting `Merge Generate Getter and Setter Button` to merge into a single action
+* Renaming a variable will auto-rename the getter and setter
+
+![](https://i.imgur.com/YguOhRc.gif)
+
+### Set variable defaults
+* Set default properties to be applied to newly created variables
+
+![](https://i.imgur.com/CQ4X0b8.png)
+
+> Here we would like to set all new variables to default to private
+
+### Auto add parent node
+* Disable this behavior by disabling `Auto Add Parent Node`
+
+![](https://i.imgur.com/rJH2ied.gif)
+
+### Auto enable Instance Editable
+* Enable `Instance Editable` when you tick Expose on Spawn!
+
+![](https://i.imgur.com/CKBKB4U.gif)
+
+### Invisible knot nodes
+* Disabled by default, enable with setting `Enable Invisible Knot Nodes`
+
+![](https://i.imgur.com/TOJMErQ.png)
