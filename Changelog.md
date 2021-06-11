@@ -3,8 +3,8 @@
 * Added open window menu, easy method to open *most* editor windows: `Ctrl+Shift+K` (this replaces the open setting menu)
 * Added tab switcher menu: `Shift+Tab`
 * Added toggle fullscreen command: `Alt+Enter`
-* Added feature: generate getter / setter. Right click on a variable, to see context menu action. [#22](https://github.com/fpwong/BlueprintAssistWiki/issues/22) (TODO: Link documentation)
-* Added auto-set variable defaults, see New Variable Defaults section in the settings (TODO: Link documentation)
+* Added feature: [generate getter / setter](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features#generate-getter-and-setter). Right click on a variable, to see context menu action. [#22](https://github.com/fpwong/BlueprintAssistWiki/issues/22)
+* Added [auto-set variable defaults](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features#set-variable-defaults). Auto set variable properties when they are created.
 * Added behavior: automatically update `Instance Editable` when you set `Expose on Spawn` to true on a variable
 * Added behavior: automatically generate parent event call when possible
 * Added live coding compile successful sound (disabled by default)
