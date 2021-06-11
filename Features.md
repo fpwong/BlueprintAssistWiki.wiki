@@ -2,6 +2,8 @@
 
 | Feature | Hotkey |
 | - | - |
+| [Blueprint Assist hotkey menu](#blueprint-assist-hotkey-menu) | CTRL + SHIFT + F1
+| [Open window menu](#open-window-menu) | CTRL + SHIFT + K
 | [Select pin](#select-pin) | ArrowKeys
 | [Select node](#select-node) | CTRL + ArrowKeys
 | [Shift camera](#shift-camera) | SHIFT + ArrowKeys
@@ -30,7 +32,6 @@
 | [Duplicate variable node](#duplicate-variable-node) | CTRL + SHIFT + V
 | [Refresh node sizes](#refresh-node-sizes) | CTRL + SHIFT + R
 | [Replace node](#replace-node) | CTRL + H
-| [Open window menu](#open-window-menu) | CTRL + SHIFT + K
 | [Toggle nodes](#toggle-nodes) | CTRL + /
 | [Split pin](#split--recombine-pin) | ALT + Q
 | [Recombine pin](#split--recombine-pin) | ALT + CTRL + Q
@@ -49,6 +50,19 @@
 | [Play live compile sound](#play-live-compile-sound)
 
 ---
+
+### Blueprint Assist hotkey menu
+
+* Open a menu which displays the hotkeys for the plugin
+
+![](https://i.imgur.com/EZSIgdv.png)
+***
+
+### Open window menu
+* Search and open a menu or setting with `CTRL + SHIFT + K`
+
+![](https://i.imgur.com/WJld0RN.gif)
+***
 
 ### Select pin
 * Use the `ArrowKeys` to move the selected pin
@@ -218,12 +232,6 @@ x
 
 ### Shift camera
 * Move the camera using `SHIFT + Arrow Keys`
-***
-
-### Open window menu
-* Search and open a menu or setting with `CTRL + SHIFT + K`
-
-![](https://i.imgur.com/WJld0RN.gif)
 ***
 
 ### Toggle nodes
