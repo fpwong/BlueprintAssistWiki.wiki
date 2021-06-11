@@ -30,7 +30,7 @@
 | [Duplicate variable node](#duplicate-variable-node) | CTRL + SHIFT + V
 | [Refresh node sizes](#refresh-node-sizes) | CTRL + SHIFT + R
 | [Replace node](#replace-node) | CTRL + H
-| [Open window menu](#open-window-menu) | CTRL + K
+| [Open window menu](#open-window-menu) | CTRL + SHIFT + K
 | [Toggle nodes](#toggle-nodes) | CTRL + /
 | [Split pin](#split--recombine-pin) | ALT + Q
 | [Recombine pin](#split--recombine-pin) | ALT + CTRL + Q
@@ -46,6 +46,7 @@
 | [Auto add parent node](#auto-add-parent-node)
 | [Auto enable Instance Editable](#auto-enable-instance-editable)
 | [Invisible knot nodes](#invisible-knot-nodes)
+| [Play live compile sound](#play-live-compile-sound)
 
 ---
 
@@ -273,3 +274,7 @@ x
 * Disabled by default, enable with setting `Enable Invisible Knot Nodes`
 
 ![](https://i.imgur.com/TOJMErQ.png)
+
+### Play live compile sound
+* Play sound upon successful live compile
+* Disabled by default, enable with setting `Play Live Compile Sound`
