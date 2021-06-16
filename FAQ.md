@@ -4,9 +4,7 @@
 | [Building for a non supported UE version](#building-for-a-non-supported-ue-version)
 | [Sharing plugin settings through source control](#sharing-plugin-settings-through-source-control)
 
----
-
-### Formatting looks off
+# Formatting looks off
 Formatting has odd spacing / wires are misaligned. This is quite a common issue. The node size is calculated and saved when you open the graph or upon creating a new node. We don't know when the size of a node changes later! 
 
 You can fix this by selecting the nodes and running the `RecalculateNodeSize` command (`CTRL+SHIFT+R`).
@@ -17,9 +15,7 @@ Most commonly this occurs even upon creating an event node. The event node spawn
 
 ![](https://i.imgur.com/XrBj5gh.gif)
 
----
-
-### Building for a non supported UE version
+# Building for a non supported UE version
 
 1. Download the plugin through the marketplace for a UE version you have currently have
 2. Open the command prompt 
@@ -40,9 +36,7 @@ Example: Building for desired version `UE_5.0EA` and our current version is `UE4
 
 > **Note: All files in the package location will be deleted, so make you are packaging to an empty folder! In the example we use *C:/TempBlueprintAssist***
 
----
-
-### Sharing plugin settings through source control
+# Sharing plugin settings through source control
 
 Navigate to the plugin settings and click the `Set as Default` button. Follow the prompts that appear.
 
