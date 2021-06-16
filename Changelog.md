@@ -1,3 +1,11 @@
+### 3.0.1
+
+* Generating getters and setters for booleans now ignores the b prefix
+* Setting `Auto-add parent node` is on by default now
+* Fix issue #36 where opening level sequence would crash editor
+* Potential fix for issue #37 where crash would occur while editing blueprints
+* Fix crash when running certain commands on non-blueprint editors
+
 ### 3.0.0
 
 * Added open window menu, easy method to open *most* editor windows: `Ctrl+Shift+K` (this replaces the open setting menu)
