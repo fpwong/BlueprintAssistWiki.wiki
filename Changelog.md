@@ -1,3 +1,8 @@
+### 3.0.2
+
+* Fix issue where check would be hit when compiling material
+* Fix issue where certain non-bp graphs would lock after formatting
+
 ### 3.0.1
 
 * Generating getters and setters for booleans now ignores the b prefix
