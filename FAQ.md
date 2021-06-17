@@ -7,7 +7,7 @@
 # Formatting looks off
 Formatting has odd spacing / wires are misaligned. This is quite a common issue. The node size is calculated and saved when you open the graph or upon creating a new node. We don't know when the size of a node changes later! 
 
-You can fix this by selecting the nodes and running the `RecalculateNodeSize` command (`CTRL+SHIFT+R`).
+You can fix this by selecting the nodes and running the `RefreshNodeSize` command (`CTRL+SHIFT+R`).
 
 ![](https://i.imgur.com/swDgaxQ.jpg)
 
