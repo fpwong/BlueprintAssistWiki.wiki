@@ -2,6 +2,8 @@
 
 * Fix issue where check would be hit when compiling material
 * Fix issue where certain non-bp graphs would lock after formatting
+* Fix issue #41 where compiling data asset bp along while data asset would cause crash
+* Fix issue where disconnecting exec links on a macro would cause crash
 
 ### 3.0.1
 
