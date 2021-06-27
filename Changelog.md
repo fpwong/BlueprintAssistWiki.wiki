@@ -1,3 +1,14 @@
+### 3.1.0
+
+* Plugin now detects node size changes and refreshes size before formatting
+    * Setting `CacheSizeWhenRequired` is renamed to `RefreshNodeSizeBeforeFormatting`, and is true by default
+    * Old behavior of refreshing upon opening a graph or adding a new node is now disabled by default, enable via setting `DetectNewNodesAndCacheNodeSizes`
+* Change Tab Switcher hotkey to `CTRL + SHIFT + Tab`
+* Added ability to shift drag nodes to drag all connected nodes (disabled by default: see bEnableShiftDraggingNodes)
+* Fix issues where graph would be locked due to ongoing transaction
+* Fix issues with several commands on non-blueprint graph types
+* Fix issue where the wrong root node would be selected when formatting
+
 ### 3.0.2
 
 * Fix issue where check would be hit when compiling material
