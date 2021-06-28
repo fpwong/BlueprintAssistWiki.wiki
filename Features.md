@@ -48,6 +48,7 @@
 | [Auto enable Instance Editable](#auto-enable-instance-editable)
 | [Invisible knot nodes](#invisible-knot-nodes)
 | [Play live compile sound](#play-live-compile-sound)
+| [Shift drag nodes](#shift-drag-nodes)
 
 ---
 
@@ -274,7 +275,7 @@ x
 ![](https://i.imgur.com/rJH2ied.gif)
 
 ### Auto enable Instance Editable
-* Enable `Instance Editable` when you tick Expose on Spawn!
+* Enable the variable property `Instance Editable` when you tick Expose on Spawn
 
 ![](https://i.imgur.com/CKBKB4U.gif)
 
@@ -286,3 +287,8 @@ x
 ### Play live compile sound
 * Play sound upon successful live compile
 * Disabled by default, enable with setting `Play Live Compile Sound`
+
+### Shift drag nodes
+* Disabled by default, enable with setting `Enable Shift Dragging Nodes`
+
+![](https://i.imgur.com/lmKPBjz.gif)
