@@ -1,3 +1,6 @@
+### 3.1.2
+* Fix issue #37 🙏
+
 ### 3.1.1
 * Detect exec pins for Niagara / AnimGraph / ControlRig graphs
 * Fix issue where shift drag node would be offset slightly
