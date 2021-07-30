@@ -1,3 +1,10 @@
+### 3.1.3
+* Add BlueprintAssist section to message log
+* Empty reroute nodes are listed in the message log upon opening a graph and compiling
+* Display bugged execution reroute nodes in the message log as errors (they have more than 1 linked output)
+* Fix usage of USTRUCT variable for issue #37
+* Fix issue assert for valid tab which would trigger upon closing a tab
+
 ### 3.1.2
 * Fix issue #37 🙏
 
