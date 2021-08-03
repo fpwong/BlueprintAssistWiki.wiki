@@ -1,3 +1,8 @@
+### 3.1.4
+* Fix issue #45
+* Detecting issues with reroute nodes now occurs only when compiling the blueprint
+* Fix issue where node size timeout notification would not timeout
+
 ### 3.1.3
 * Add BlueprintAssist section to message log
 * Empty reroute nodes are listed in the message log upon opening a graph and compiling
