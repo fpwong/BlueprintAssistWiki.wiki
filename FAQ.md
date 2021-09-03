@@ -59,7 +59,7 @@ PinTextHighlightColor=(R=0.728000,G=0.364000,B=0.003000,A=1.000000)
 ...
 ```
 
-# Stop any editor plugin from compiling when packaging
+# Stop any editor plugin from building / compiling when packaging
 
 * Unfortunately this seems to be impossible to do from within a plugin due to a bug. I have submitted an issue for this so hopefully it is fixed in the future.
 
