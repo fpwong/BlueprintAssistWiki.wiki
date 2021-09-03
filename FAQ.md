@@ -58,3 +58,22 @@ PinHighlightColor=(R=0.200000,G=0.200000,B=0.200000,A=1.000000)
 PinTextHighlightColor=(R=0.728000,G=0.364000,B=0.003000,A=1.000000)
 ...
 ```
+
+# Stop any editor plugin from compiling when packaging
+
+* Unfortunately this seems to be impossible to do from my side due to a bug. I have submitted an issue for this so hopefully it is fixed in the future.
+
+* For now, you will need to tell the plugin to whitelist only the Editor in your project's `.uproject` file like so:
+
+```
+    "Plugins": [
+        {
+            "Name": "BlueprintAssist",
+            "Enabled": true,
+            "MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/9e895371fa3a471c87337860d6f341ff",
+            "WhitelistTargets": [
+                "Editor"
+            ]
+        }
+    ]
+```
