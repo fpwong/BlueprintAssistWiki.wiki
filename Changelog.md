@@ -1,3 +1,22 @@
+### 3.2.0
+
+* Added improved comment formatting support, disabled by default but please try out the setting `Apply Comment Padding` (can be enabled in the toolbar)
+    * Limitations include: no padding for parameter nodes or reroute nodes, does not apply to non-blueprint graphs
+    * Removed old setting `Account For Comments`
+* Added settings related to default function properties (see `New Function Defaults`)
+* Added setting `Auto Zoom to Node Behavior`: Determines when the viewport will zoom to the newly created node `{ Never, Always, Outside Viewport (default) }`
+* Added `Create asset menu` to create a new asset `CTRL + ALT + n`
+* Added `Switch workflow mode` menu for AnimBP and WidgetBP `ALT + o` 
+    * I realised there is a leftover debug message when opening this menu, this will be removed in the next update)
+* Added `Focus Graph Panel` command, default unbound
+* Added message log warning for nodes on the graph which are extremely far away
+* Disable `Auto Insert Comment` behavior (it is now included in the AutoSizeComment plugin)
+* Fix issue #50
+* Fix issue where input events would be blocked when pressing escape
+* Fix issue where a menu created when dropping a node (such as the Get / Set menu when dropping a variable) would be instantly closed due to changing focus
+* Fix issue where the MessageLog module would be included when building the game for non-editor targets
+    * Please read [this link](https://github.com/fpwong/BlueprintAssistWiki/wiki/FAQ#stop-any-editor-plugin-from-building--compiling-when-packaging) about disabling editor plugins when building your game
+* Fix issues with EditDetailsMenu
 ### 3.1.4
 * Fix issue #45
 * Detecting issues with reroute nodes now occurs only when compiling the blueprint
