@@ -10,6 +10,7 @@
     * I realised there is a leftover debug message when opening this menu, this will be removed in the next update)
 * Added `Focus Graph Panel` command, default unbound
 * Added message log warning for nodes on the graph which are extremely far away
+* Non-blueprint formatter settings are set via graph class name. See `Non Blueprint Formatter Settings`.
 * Disable `Auto Insert Comment` behavior (it is now included in the AutoSizeComment plugin)
 * Fix issue #50
 * Fix issue where input events would be blocked when pressing escape
