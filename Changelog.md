@@ -1,3 +1,8 @@
+### 3.2.1
+* Fix issue #51
+* Remove log message when opening Switch Workflow Menu
+* Rename variable defaults settings, now prefixed with `Variable`
+
 ### 3.2.0
 
 * Added improved comment formatting support, disabled by default but please try out the setting `Apply Comment Padding` (can be enabled in the toolbar)
