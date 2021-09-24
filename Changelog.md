@@ -1,3 +1,8 @@
+### 3.2.2
+* Disabled toolbar on unsupported files
+* Setting `Apply comment padding` now works on non-blueprint graphs
+* Fix issue #52 crash when formatting certain parameter node layout
+
 ### 3.2.1
 * Fix issue #51
 * Remove log message when opening Switch Workflow Menu
