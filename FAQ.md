@@ -84,7 +84,7 @@ PinTextHighlightColor=(R=0.728000,G=0.364000,B=0.003000,A=1.000000)
 
 1. Hover the Blueprint Assist toolbar to read the Graph Type (if there is no toolbar, then the plugin failed to detect any graphs)
 
-![](https://i.imgur.com/xYzEyrP.png)
+![](https://i.imgur.com/gvOWMoR.png)
 
 2. Depending on the style of graph
    * If it is a Blueprint style graph, add the graph type to `Editor Preferences > Blueprint Formatting > Use Blueprint Formatting for These Graphs` 
