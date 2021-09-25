@@ -3,6 +3,8 @@
 | [Formatting looks off](#formatting-looks-off)
 | [Building for a non supported UE version](#building-for-a-non-supported-ue-version)
 | [Sharing plugin settings through source control](#sharing-plugin-settings-through-source-control)
+| [Stop plugin from compiling when packaging](#stop-any-editor-plugin-from-building--compiling-when-packaging)
+| [Support for custom graphs](#support-for-custom-graphs)
 
 # Formatting looks off
 Formatting has odd spacing / wires are misaligned. This is quite a common issue. The node size is calculated and saved when you open the graph or upon creating a new node. We don't know when the size of a node changes later! 
@@ -77,3 +79,19 @@ PinTextHighlightColor=(R=0.728000,G=0.364000,B=0.003000,A=1.000000)
         }
     ]
 ```
+
+# Support for custom graphs
+
+1. Hover the Blueprint Assist toolbar to read the Graph Type (if there is no toolbar, then the plugin failed to detect any graphs)
+
+![](https://i.imgur.com/xYzEyrP.png)
+
+2. Depending on the style of graph
+   * If it is a Blueprint style graph, add the graph type to `Editor Preferences > Blueprint Formatting > Use Blueprint Formatting for These Graphs` 
+
+![](https://i.imgur.com/NQQij9f.png)
+   * Otherwise, add the graph type to `Editor Preferences > Other Graphs > Non Blueprint Formatter Settings`. Set the direction of the graph (output if the graph executes right or input if the graph executes left). 
+
+![](https://i.imgur.com/DtS5a0Y.png)
+
+3. Close and open your graph again and the plugin should be enabled for that graph type
