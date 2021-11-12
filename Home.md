@@ -1,9 +1,9 @@
 # [Marketplace](https://www.unrealengine.com/marketplace/en-US/product/blueprint-assist) | [Forum Post](https://forums.unrealengine.com/t/blueprint-assist-plugin/214123)
 
-### The Blueprint Assist plugin adds a large number of QOL features when working with blueprints
+The Blueprint Assist plugin adds a large number of QOL features when working with blueprints
 
-***
-*This page is a quick overview: for a full list of features please look at the [Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page*
+> This page is a quick overview: for a full list of features please look at the [Features](https://github.com/fpwong/BlueprintAssistWiki/wiki/Features) page
+
 ***
 ### Formatting
 #### Blueprints
