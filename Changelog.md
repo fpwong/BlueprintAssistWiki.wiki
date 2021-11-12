@@ -1,3 +1,12 @@
+### 3.2.3
+* Added setting to globally disable auto formatting `Globally disable auto formatting`
+* Holding `SHIFT` in the Go to symbol menu and selecting an item will open in a new tab
+* Disable support for control rig graph due to large number of issues
+* Fix performance issue where expensive function was being called on mouse move
+* Fix issue #58 where a newly created node from collapsing a graph would be incorrectly linked
+* Fix issue #60 shift dragging behaviour was not working
+* Fix issue #61 where enhanced input nodes were not recognized in the Go to synbol menu
+
 ### 3.2.2
 * Disabled toolbar on unsupported files
 * Setting `Apply comment padding` now works on non-blueprint graphs
