@@ -1,3 +1,6 @@
+### 3.2.4
+* Fix issue where the BlueprintAssist toolbar was not being created correctly
+
 ### 3.2.3
 * Added setting to globally disable auto formatting `Globally disable auto formatting`
 * Holding `SHIFT` in the Go to symbol menu and selecting an item will open in a new tab
