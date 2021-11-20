@@ -1,5 +1,5 @@
 ### 3.2.5
-* Fix crash when opening certain asset types
+* Fix crash in UE4.26 and earlier when opening certain asset types
 
 ### 3.2.4
 * Fix issue where the BlueprintAssist toolbar was not being created correctly
