@@ -1,6 +1,6 @@
 ### 3.2.6
 * Fix issue #62 crash when running duplicate nodes for each link `CTRL + SHIFT + V`
-* Fix crash related to TWeakPtr<FExtender>
+* Fix crash related to `TWeakPtr<FExtender>`
 * Fix issue where hidden pins would be focused when selecting certain nodes
 
 ### 3.2.5
