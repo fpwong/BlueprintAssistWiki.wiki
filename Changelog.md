@@ -1,3 +1,8 @@
+### 3.2.7
+* Set `bUseUObjects` to true by default (fix for Access Violation crash)
+* Toolbar is now generated when a valid graph is opened (UE4.27 or later)
+* Fix issue #64 where interface functions were able to be set to private
+
 ### 3.2.6
 * Fix issue #62 crash when running duplicate nodes for each link `CTRL + SHIFT + V`
 * Fix crash related to `TWeakPtr<FExtender>`
