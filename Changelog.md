@@ -1,3 +1,7 @@
+### 3.2.8
+* Fix issue with toolbar for old version of UE (4.26 and earlier)
+* Potential fix for issue #65 when hitting ensure condition
+
 ### 3.2.7
 * Set `bUseUObjects` to true by default (fix for Access Violation crash)
 * Toolbar is now generated when a valid graph is opened (UE4.27 or later)
