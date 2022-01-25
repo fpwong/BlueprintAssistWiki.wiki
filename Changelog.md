@@ -1,5 +1,5 @@
 ### 3.2.9
-* Improved node navigation: using left / right when selecting a pin in the same direction will jump between nodes
+* Improved node navigation: pressing left / right in the same direction as the selected pin will jump between nodes
 * Removed setting `UseUObjects`, now is the default behaviour
 * Newly created variable nodes are now selected on creation
 
