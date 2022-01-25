@@ -1,3 +1,8 @@
+### 3.2.9
+* Improved node navigation: using left / right when selecting a pin in the same direction will jump between nodes
+* Removed setting `UseUObjects`, now is the default behaviour
+* Newly created variable nodes are now selected on creation
+
 ### 3.2.8
 * Fix issue with toolbar for old version of UE (4.26 and earlier)
 * Potential fix for issue #65 when hitting ensure condition
