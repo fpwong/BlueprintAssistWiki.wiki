@@ -1,3 +1,11 @@
+### 3.2.11
+* Moving nodes using the `select pin` command now ignores knot nodes
+* Fix occasional crash on closing editor
+
+### 3.2.10
+* Remove Auto Insert Comment behaviour (is now included in the Auto Size Comment plugin)
+* Fix issue where nodes would be centered if they are offscreen when you select them
+
 ### 3.2.9
 * Improved node navigation: pressing left / right in the same direction as the selected pin will jump between nodes
 * Removed setting `UseUObjects`, now is the default behaviour
