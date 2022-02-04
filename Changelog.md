@@ -1,3 +1,8 @@
+### 3.2.12
+* `Swap Node` now swaps position of node even when auto-formatting is off
+* Fix issue where changing windows would sometimes fail to detect that the active tab changed
+* Fix issue #73 where toolbar command keyboard shortcuts were not being processed
+
 ### 3.2.11
 * Moving nodes using the `select pin` command now ignores knot nodes
 * Fix occasional crash on closing editor
