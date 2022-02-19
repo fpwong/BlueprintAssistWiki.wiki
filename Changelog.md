@@ -1,3 +1,6 @@
+### 3.2.13
+* Fix issue #76 where plugin would cause cooking to fail (change plugin type to EditorNoCommandlet)
+
 ### 3.2.12
 * `Swap Node` now swaps position of node even when auto-formatting is off
 * Fix issue where changing windows would sometimes fail to detect that the active tab changed
