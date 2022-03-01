@@ -25,18 +25,15 @@ Most commonly this occurs even upon creating an event node. The event node spawn
 
 > "**%UNREAL_DESIRED%**/Engine/Build/BatchFiles/RunUAT.bat" BuildPlugin -Plugin="**%UNREAL_CURRENT%**/Engine/Plugins/Markeplace/BlueprintAssist/BlueprintAssist.uplugin" -Package="**%OUT_LOCATION%**" -CreateSubFolder
 
-Example: Building for desired version `UE_5.0EA` and our current version is `UE4.26`.
+Example: Building for desired version `UE_5.0` and our current version is `UE4.26`.
 
-> "**C:/Program Files/Epic Games/UE_5.0EA/Engine/Build/BatchFiles/RunUAT.bat**" BuildPlugin -Plugin="**C:/Program Files/Epic Games/UE4.26/Engine/Plugins/Marketplace/BlueprintAssist/BlueprintAssist.uplugin**" -Package="**C:/TempBlueprintAssist**" -CreateSubFolder
+> "**C:/Program Files/Epic Games/UE_5.0/Engine/Build/BatchFiles/RunUAT.bat**" BuildPlugin -Plugin="**C:/Program Files/Epic Games/UE4.26/Engine/Plugins/Marketplace/BlueprintAssist/BlueprintAssist.uplugin**" -Package="**C:/TempBlueprintAssist**" -CreateSubFolder
 
 4. Open `BlueprintAssist.uplugin` in a text editor (above, it will located at `C:/TempBlueprintAssist/BlueprintAssist/BlueprintAssist.uplugin`)
     * Set EngineVersion to your desired version `"EngineVersion": "5.0.0"`
 5. Copy the built plugin from your package location (`C:/TempBlueprintAssist/BlueprintAssist`) into either your:
     * Project plugin location `%PROJECT_DIR%/Plugins`
-    * Engine plugin marketplace folder `C:/Epic Games/UE_5.0EA/Engine/Plugins/Marketplace`
-
-
-> **Note: All files in the package location will be deleted, so make you are packaging to an empty folder! In the example we use *C:/TempBlueprintAssist***
+    * Engine plugin marketplace folder `C:/Epic Games/UE_5.0/Engine/Plugins/Marketplace`
 
 # Sharing plugin settings through source control
 
