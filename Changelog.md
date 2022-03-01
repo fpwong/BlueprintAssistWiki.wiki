@@ -1,3 +1,7 @@
+### 3.2.14
+* Fix compile issues with UE5 preview (UE5 early access is no longer supported)
+* Previously node's comment bubbles would be globally set to the same value (not pinned by default). This is now disabled by default. You can enable this via the settings `Enable Global Comment Bubble Pinned` and `Global Comment Bubble Pinned Value`.
+
 ### 3.2.13
 * Fix issue #76 where plugin would cause cooking to fail (change plugin type to EditorNoCommandlet)
 
