@@ -58,11 +58,9 @@ PinTextHighlightColor=(R=0.728000,G=0.364000,B=0.003000,A=1.000000)
 ...
 ```
 
-# Stop any editor plugin from building / compiling when packaging
+# Stop plugin from building / compiling when packaging
 
-* Unfortunately this seems to be impossible to do from within a plugin due to a bug. I have submitted an issue for this so hopefully it is fixed in the future.
-
-* For now, you will need to tell the plugin to whitelist only the Editor in your project's `.uproject` file like so:
+* Open your project's `.uproject` file and go to the plugins section. We need to set the `WhitelistTargets` to only the Editor.
 
 ```
     "Plugins": [
