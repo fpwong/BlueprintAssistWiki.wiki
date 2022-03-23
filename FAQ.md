@@ -21,7 +21,7 @@ Most commonly this occurs even upon creating an event node. The event node spawn
 
 1. Download the plugin through the marketplace for a UE version you have currently have
 2. Open the command prompt 
-3. Run this command to build the plugin
+3. Run this command to build the plugin **(The command will not work if you use powershell!)**
 
 > "**%UNREAL_DESIRED%**/Engine/Build/BatchFiles/RunUAT.bat" BuildPlugin -Plugin="**%UNREAL_CURRENT%**/Engine/Plugins/Markeplace/BlueprintAssist/BlueprintAssist.uplugin" -Package="**%OUT_LOCATION%**" -CreateSubFolder
 
