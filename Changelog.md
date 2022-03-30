@@ -1,3 +1,8 @@
+### 3.2.15
+* Fix crash when formatting certain GameplayAbility nodes (Wait Target Data)
+* Fix crash when accessing polygon editor tab
+* Fix issue where toolbar button would be applied multiple times to certain assets
+
 ### 3.2.14
 * Fix compile issues with UE5 preview (UE5 early access is no longer supported)
 * Previously node's comment bubbles would be globally set to the same value (not pinned by default). This is now disabled by default. You can enable this via the settings `Enable Global Comment Bubble Pinned` and `Global Comment Bubble Pinned Value`.
