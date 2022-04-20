@@ -21,6 +21,7 @@
 | [Toggle context sensitive](#toggle-context-sensitive) | CTRL + T
 | [Swap node left/right](#swap-node-left/right) | CTRL + SHIFT + Left/Right
 | [Edit selected pin value](#edit-selected-pin-value) | CTRL + E
+| [Switch workflow mode](#switch-workflow-mode) | ALT + O
 | [Edit details menu](#edit-details-menu) | CTRL + SHIFT + E
 | [Zoom to node tree](#zoom-to-node-tree) | CTRL + =
 | [Add Symbol menu](#add-symbol-menu) | CTRL + SHIFT + A
@@ -166,6 +167,12 @@
 * Pressing the hotkey again will move to the next editable value on the pin (for example when editing the Delta Location Vector)
 
 ![](https://i.imgur.com/o9nwFSc.gif)
+***
+
+### Switch workflow mode
+* Press `ALT + O` to switch workflow mode. This is mainly for AnimBP, WidgetBP and BehaviorTrees (let me know if there are other graphs you would like to be supported).
+* In the AnimBP, it will open a menu since there are more than 2 modes to be selected from
+
 ***
 ### Edit details menu
 * Pressing `CTRL + SHIFT + E` will bring up a menu with a list of variables in the Details panel
