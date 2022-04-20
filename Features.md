@@ -31,7 +31,6 @@
 | [Open context menu for pin](#open-context-menu-for-pin) | CTRL+  M
 | [Open context menu for node](#open-context-menu-for-node) | CTRL + SHIFT + M
 | [Duplicate variable node](#duplicate-variable-node) | CTRL + SHIFT + V
-| [Refresh node sizes](#refresh-node-sizes) | CTRL + SHIFT + R
 | [Replace node](#replace-node) | CTRL + H
 | [Toggle nodes](#toggle-nodes) | CTRL + /
 | [Split pin](#split--recombine-pin) | ALT + Q
@@ -170,7 +169,7 @@
 ***
 
 ### Switch workflow mode
-* Press `ALT + O` to switch workflow mode. This is mainly for AnimBP, WidgetBP and BehaviorTrees (let me know if there are other graphs you would like to be supported).
+* Press `ALT + O` to switch workflow mode. This is mainly for AnimBP, WidgetBP and BehaviorTrees
 * In the AnimBP, it will open a menu since there are more than 2 modes to be selected from
 
 ***
@@ -222,14 +221,6 @@
 * Pressing `CTRL + SHIFT + V` will duplicate a variable node for each of it's links
 
 ![](https://i.imgur.com/Ttm6kVR.gif)
-***
-### Refresh node sizes
-* Pressing `CTRL + SHIFT + R` will refresh the node sizes used internally by the plugin
-* This is required as nodes will often change their size when renaming, adding / removing pins or when expanded
-
-![](https://i.imgur.com/O5mKFXU.gif)
-
->  Here, the `Print String` node has been expanded and its height changes. We need to refresh the node size to get the formatting correct.
 ***
 
 ### Replace node
