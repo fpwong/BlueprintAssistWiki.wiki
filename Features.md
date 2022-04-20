@@ -224,7 +224,7 @@
 
 >  Here, the `Print String` node has been expanded and its height changes. We need to refresh the node size to get the formatting correct.
 ***
-x
+
 ### Replace node
 * Replace the selected node with a new node by pressing `CTRL + H`
 
