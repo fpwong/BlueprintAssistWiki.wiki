@@ -1,3 +1,8 @@
+ ### 3.2.16
+* Fix crash when opening `Switch Workflow Mode` menu for an AnimBP in UE5
+* `Switch Workflow Mode` now toggles workflow when editing WidgetBP or Behaviour Trees
+* Change default `Toggle Node` hotkey from `Control + Backslash` to `Control + Slash`
+
 ### 3.2.15
 * Fix crash when formatting certain GameplayAbility nodes (Wait Target Data)
 * Fix crash when accessing polygon editor tab
