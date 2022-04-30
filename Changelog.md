@@ -1,4 +1,7 @@
- ### 3.2.16
+### 3.2.17
+* Fix issue where the Metasound Graph would reset node positions on save after formatting nodes
+
+### 3.2.16
 * Fix crash when opening `Switch Workflow Mode` menu for an AnimBP in UE5
 * `Switch Workflow Mode` now toggles workflow when editing WidgetBP or Behaviour Trees
 * Change default `Toggle Node` hotkey from `Control + Backslash` to `Control + Slash`
