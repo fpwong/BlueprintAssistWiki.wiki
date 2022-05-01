@@ -1,5 +1,5 @@
 ### 3.2.17
-* Fix issue where the Metasound Graph would reset node positions on save after formatting nodes
+* Fix issue where the Metasound Graph would reset the position of nodes on save after running node formatting
 
 ### 3.2.16
 * Fix crash when opening `Switch Workflow Mode` menu for an AnimBP in UE5
