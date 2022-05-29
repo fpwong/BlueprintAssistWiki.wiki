@@ -1,3 +1,8 @@
+### 3.2.18
+* Added feature: additional drag nodes chords, keys to simulate left mouse dragging on the graph editor. See setting `Additional Drag Nodes Chords`
+* Added feature: right click context menu option for converting variable nodes from `get to set` and `set to get`
+* Fix crash when undoing generate variable getter and setter
+
 ### 3.2.17
 * Fix issue where the Metasound Graph would reset the position of nodes on save after running node formatting
 
