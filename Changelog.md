@@ -1,6 +1,7 @@
 ### 3.2.18
-* Added feature: additional drag nodes chords, keys to simulate left mouse dragging on the graph editor. See setting `Additional Drag Nodes Chords`
-* Added feature: right click context menu option for converting variable nodes from `get to set` and `set to get`
+* Added feature: Additional drag nodes chords, keys to simulate left mouse dragging on the graph editor. See setting `Additional Drag Nodes Chords`
+* Added feature: Right click context menu option for converting variable nodes from `get to set` and `set to get`
+* Added feature: Implemented function defaults. See settings under `New Function Defaults`
 * Fix crash when undoing generate variable getter and setter
 
 ### 3.2.17
