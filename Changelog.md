@@ -1,3 +1,14 @@
+### 3.3.1
+* Fix crash when opening Material graph [#80](https://github.com/fpwong/BlueprintAssistWiki/issues/80)
+
+### 3.3.0
+* Changed how the selected pin is highlighted
+   * If you see a solid box around your pins please change the setting `Pin Highlight Color` to a transparent color
+   * Default color is `(0.6, 0.6, 0.6, 0.33)`
+* Fix issue where moving selection in a BA filtered menu would be one off when moving selection upwards for the first time
+* Fix Niagara graphs not being detected by the plugin in UE5
+* Fix issue when converting variable get to set for local variables
+
 ### 3.2.18
 * Added feature: Additional drag nodes chords, keys to simulate left mouse dragging on the graph editor. See setting `Additional Drag Nodes Chords`
 * Added feature: Right click context menu option for converting variable nodes from `get to set` and `set to get`
