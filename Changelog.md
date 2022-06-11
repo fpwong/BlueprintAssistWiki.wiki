@@ -1,3 +1,8 @@
+### 3.3.2
+* Fix issue where users may see a solid color box around their selected pin
+     * Rename setting `Pin Highlight Color` to `Selected Pin Highlight Color`
+* Fix one off error when scrolling through BA filtered lists
+
 ### 3.3.1
 * Fix crash when opening Material graph [#80](https://github.com/fpwong/BlueprintAssistWiki/issues/80)
 
