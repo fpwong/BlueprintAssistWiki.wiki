@@ -1,5 +1,5 @@
 ### 4.0.0
-* Reworked the comment padding and knot creation algorithms (only on blueprint graphs)
+* Reworked the comment padding and knot (reroute) creation algorithms (only on blueprint graphs)
 * Added feature `Folder Bookmarks` for the content browser
   * Press `CTRL + SHIFT + {0-9}` while the content browser is focused to create a bookmark
   * `CTRL + {0-9}` to activate that bookmark
