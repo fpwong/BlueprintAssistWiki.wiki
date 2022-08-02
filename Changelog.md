@@ -1,3 +1,16 @@
+### 4.0.0
+* Reworked the comment padding and knot creation algorithms (only on blueprint graphs)
+* Added feature `Folder Bookmarks` for the content browser
+  * Press `CTRL + SHIFT + {0-9}` while the content browser is focused to create a bookmark
+  * `CTRL + {0-9}` to activate that bookmark
+  * Change the hotkey in the setting `Folder Bookmarks`
+* Rename shift dragging to `Group Drag Chords`. Default key is `SHIFT`.
+* Reenable support for control rig graph in UE5
+* Plugin now does not run when the game is playing in PIE and has focus
+* Fix crash when opening certain asset editors (ILIAD plugin and runtime curve editor)
+  * Added setting `Supported Asset Editors` so we don't try to add toolbar to invalid editors
+* Fix issue where the function / variable defaults were not being applied
+
 ### 3.3.2
 * Fix issue where users may see a solid color box around their selected pin
      * Rename setting `Pin Highlight Color` to `Selected Pin Highlight Color`
