@@ -49,6 +49,7 @@
 | [Invisible knot nodes](#invisible-knot-nodes)
 | [Play live compile sound](#play-live-compile-sound)
 | [Shift drag nodes](#shift-drag-nodes)
+| [Folder bookmarks](#folder-bookmarks)
 
 ---
 
@@ -290,3 +291,9 @@
 * Disabled by default, enable with setting `Enable Shift Dragging Nodes`
 
 ![](https://i.imgur.com/lmKPBjz.gif)
+
+### Folder bookmarks
+Keybindings to activate a folder in the content browser. While the content browser is open:
+* Press `CTRL + SHIFT + {0-9}` to set the bookmark
+* Press `CTRL + {0-9}` to activate the bookmark
+* See setting `Folder bookmarks` to change keybindings for bookmarks
