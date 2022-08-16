@@ -1,3 +1,9 @@
+### 4.0.1
+* Added feature `Cut / Paste` for files & folders in the content browser
+* Added feature `Focus Search Box (CTRL + F)` which gives keyboard focus to the search box in the focused tab
+* Fix issue #86 compile issues when disabling precompiled headers
+* Fix crash #87 when running dedicated server
+
 ### 4.0.0
 * Reworked the comment padding and knot (reroute) creation algorithms (only on blueprint graphs)
 * Added feature `Folder Bookmarks` for the content browser
