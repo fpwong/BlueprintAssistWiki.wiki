@@ -1,3 +1,8 @@
+### 4.0.2
+* Fix crash related to owning node (issue #88)
+* Add support for Logic Driver plugin graphs
+* Set default AutoFormatting behavior to `Never` on material graphs
+
 ### 4.0.1
 * Added feature `Cut / Paste` for files & folders in the content browser
 * Added feature `Focus Search Box (CTRL + F)` which gives keyboard focus to the search box in the focused tab
