@@ -1,8 +1,10 @@
 ### 4.0.3
 * Add hotkey to `Go To Parent Class Definition (CTRL + SHIFT + B)`
-* Add setting for default category when generating getters and setters (see `Default Generated (Setters / Getter) Category`) 
+* Add setting for default category when generating getters and setters
+  * See setting `Default Generated Setters Category` & `Default Generated Getters Category`
 * Add feature `Go To Pin Class Definition` in the context menu for a pin (when you right click a pin)
 * Add feature `Double Click Node Go To Definition` for Cast nodes
+  * See setting `Enable Double Click Node Go To Definition` if you would like to disable this
 * Implement comment padding for simple formatter (used for anim bp, metasound graph, material editor and more)
 
 ### 4.0.2
