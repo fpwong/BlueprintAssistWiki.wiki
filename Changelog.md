@@ -1,3 +1,10 @@
+### 4.0.3
+* Add hotkey to `Go To Parent Class Definition (CTRL + SHIFT + B)`
+* Add setting for default category when generating getters and setters (see `Default Generated (Setters / Getter) Category`) 
+* Add feature `Go To Pin Class Definition` in the context menu for a pin (when you right click a pin)
+* Add feature `Double Click Node Go To Definition` for Cast nodes
+* Implement comment padding for simple formatter (used for anim bp, metasound graph, material editor and more)
+
 ### 4.0.2
 * Fix crash related to owning node (issue #88)
 * Add support for Logic Driver plugin graphs
