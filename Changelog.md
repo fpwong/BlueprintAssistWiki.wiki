@@ -1,6 +1,7 @@
 ### 4.0.4
 * Added setting `Show Overlay When Caching Nodes` (enabled by default)
-  * Shows the progress when caching node sizes on the graph. Blocks the user from seeing the graph jump around when caching nodes as this can cause discomfort for photosensitive users.
+  * Shows a progress bar when caching node sizes on the graph
+  * Also blocks the user from seeing the graph jump around when caching nodes as this can cause discomfort for photosensitive users
 * Fix issue where the `Toggle Context Sensitive` command was not working
 
 ### 4.0.3
