@@ -1,3 +1,8 @@
+### 4.0.4
+* Added setting `Show Overlay When Caching Nodes` (enabled by default)
+  * Shows the progress when caching node sizes on the graph. Blocks the user from seeing the graph jump around when caching nodes as this can cause discomfort for photosensitive users.
+* Fix issue where the `Toggle Context Sensitive` command was not working
+
 ### 4.0.3
 * Add hotkey to `Go To Parent Class Definition (CTRL + SHIFT + B)`
 * Add setting for default category when generating getters and setters
