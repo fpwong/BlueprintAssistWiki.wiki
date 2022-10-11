@@ -1,3 +1,7 @@
+### 4.0.5
+* Improved look of overlay when caching nodes. Hide center progress bar if we only need to cache a few nodes.
+* Fix issue with knot creation (issue #89)
+
 ### 4.0.4
 * Added setting `Show Overlay When Caching Nodes` (enabled by default)
   * Shows a progress bar when caching node sizes on the graph
