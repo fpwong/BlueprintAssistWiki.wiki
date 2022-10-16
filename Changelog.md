@@ -1,3 +1,11 @@
+### 4.0.6
+* Fix compile issues in UE5.1
+* Add setting `AlignExecNodesTo8x8Grid` ([issue #67](https://github.com/fpwong/BlueprintAssistWiki/issues/67))
+* Add setting `FormatAllHorizontalAlignment`: Align the left-side of a node-tree either by containing `Comment` or by the `RootNode`
+  * Set to `RootNode` by default (previously used `Comment`)
+* Fix issue where node size change would not be detected if the pin's default object had changed
+* Fix crash when formatting related to CommentUnder (issue #90)
+
 ### 4.0.5
 * Improved look of overlay when caching nodes. Hide center progress bar if we only need to cache a few nodes.
 * Fix issue with knot creation (issue #89)
