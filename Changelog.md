@@ -1,3 +1,6 @@
+### 4.0.7
+* Fix issues #92 and #93 related to badly created reroute nodes
+
 ### 4.0.6
 * Fix compile issues in UE5.1
 * Add setting `AlignExecNodesTo8x8Grid` (disabled by default) ([issue #67](https://github.com/fpwong/BlueprintAssistWiki/issues/67))
