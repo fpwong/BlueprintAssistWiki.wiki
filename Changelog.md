@@ -1,3 +1,6 @@
+### 4.0.8
+* Fix crash #95 when running selective formatting
+
 ### 4.0.7
 * Fix issues #92 and #93 related to badly created reroute nodes
 
