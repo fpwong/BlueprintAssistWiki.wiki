@@ -1,3 +1,8 @@
+### 4.0.9
+* Fix compile issues with 5.1
+* Fix issue #99 where FText pin changes were not being detected for size changes
+* Fix issue #100 where auto-generated parent node would overlap event node when auto-formatting is disabled
+
 ### 4.0.8
 * Fix crash #95 when running selective formatting
 
@@ -5,7 +10,7 @@
 * Fix issues #92 and #93 related to badly created reroute nodes
 
 ### 4.0.6
-* Fix compile issues in UE5.1
+* Fix compile issues in UE5.1EA
 * Add setting `AlignExecNodesTo8x8Grid` (disabled by default) ([issue #67](https://github.com/fpwong/BlueprintAssistWiki/issues/67))
 * Add setting `FormatAllHorizontalAlignment`: Align the left-side of a node-tree either by containing `Comment` or by the `RootNode`
   * Set to `RootNode` by default (previously used `Comment`)
