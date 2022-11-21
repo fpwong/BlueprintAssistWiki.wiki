@@ -1,7 +1,7 @@
 ### 4.0.9
 * Fix compile issues with 5.1
 * Fix issue #99 where FText pins were not being detected for size changes
-* Fix issue #100 where auto-generated parent node would overlap event node when auto-formatting is disabled
+* Fix issue #100 where auto-generated parent would overlap event node when auto-formatting is disabled
 
 ### 4.0.8
 * Fix crash #95 when running selective formatting
