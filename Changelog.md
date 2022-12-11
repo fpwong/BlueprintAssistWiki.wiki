@@ -1,5 +1,5 @@
 ### 4.0.10
-* Change `DisconnectNodeExecution` hotkey from to `ALT+D` (`CTRL+D` is now used by Unreal for duplicate node)
+* Change `DisconnectNodeExecution` hotkey to `ALT+D` (`CTRL+D` is now used by Unreal for duplicate node)
 * Fix issue where find search bar (`CTRL+F`) was not working correctly in the level editor in 5.1
 * Fix bad pin alignment in 5.1
 * Fix accessing stale ptrs on shutdown (issue #103)
