@@ -1,3 +1,10 @@
+### 4.0.10
+* Change `DisconnectNodeExecution` hotkey from to `ALT+D` (`CTRL+D` is now used by Unreal for duplicate node)
+* Fix issue where find search bar (`CTRL+F`) was not working correctly in the level editor in 5.1
+* Fix bad pin alignment in 5.1
+* Fix accessing stale ptrs on shutdown (issue #103)
+* Fix warning messages related to uninitialized variables
+
 ### 4.0.9
 * Fix compile issues with 5.1
 * Fix issue #99 where FText pins were not being detected for size changes
