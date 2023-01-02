@@ -1,3 +1,9 @@
+### 4.0.11
+* Add setting `Cache Save Location`. Choose to save the cache file in the `Project/Saved` or `Plugin` folder.
+* Fix missing `WidgetBlueprintEditor` in `SupportedAssetEditors` setting
+* Fix undo not working for `AdditionalDragNode` and `GroupMovement` features
+* Fix node size change not being detected when changing event nodes replication setting
+
 ### 4.0.10
 * Change `DisconnectNodeExecution` hotkey to `ALT+D` (old `CTRL+D` is now used by Unreal for duplicate node)
 * Fix issue where find search bar (`CTRL+F`) was not working correctly in the level editor in 5.1
