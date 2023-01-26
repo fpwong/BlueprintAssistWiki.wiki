@@ -1,3 +1,7 @@
+# This wiki is no longer updated, please go to: https://blueprintassist.github.io/
+
+---
+
 # [Marketplace](https://www.unrealengine.com/marketplace/en-US/product/blueprint-assist) | [Forum Post](https://forums.unrealengine.com/t/blueprint-assist-plugin/214123)
 
 The Blueprint Assist plugin adds a large number of quality of life features when working with blueprints
