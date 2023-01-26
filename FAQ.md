@@ -1,3 +1,5 @@
+This wiki is no longer updated, please go to: https://blueprintassist.github.io/miscellaneous/faq/
+
 | Table of Contents |
 | - |
 | [Formatting looks off](#formatting-looks-off)
