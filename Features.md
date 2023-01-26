@@ -1,3 +1,7 @@
+# This wiki is no longer updated, please go to: https://blueprintassist.github.io/features/command-list/
+
+---
+
 ## Table of Contents
 
 | Feature | Hotkey |
