@@ -1,3 +1,8 @@
+# This wiki is no longer updated, please go to: https://blueprintassist.github.io/miscellaneous/changelog/
+
+---
+
+
 ### 4.0.11
 * Add setting `Cache Save Location`. Choose to save the cache file in the `Project/Saved` or `Plugin` folder.
 * Fix missing `WidgetBlueprintEditor` in `SupportedAssetEditors` setting
