@@ -1,4 +1,4 @@
-# This wiki is no longer updated, please go to: https://blueprintassist.github.io/miscellaneous/changelog/
+# This page is not used anymore but instead they are posted as releases here: https://github.com/fpwong/BlueprintAssistWiki/releases
 
 ---
 
