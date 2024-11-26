@@ -1,1 +1,3 @@
-# This wiki is no longer updated, please see features here: https://blueprintassist.github.io/features/command-list/
+# This wiki is no longer updated, please see this page in the new wiki
+
+https://blueprintassist.github.io/features/command-list/
