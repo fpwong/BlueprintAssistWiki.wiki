@@ -1,1 +1,3 @@
-# This wiki is no longer updated, too see FAQ please go to: https://blueprintassist.github.io/miscellaneous/faq/
+# This wiki is no longer updated, please see this page in the new wiki
+
+https://blueprintassist.github.io/miscellaneous/faq/
